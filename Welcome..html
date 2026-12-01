@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            padding: 30px;
+            background: linear-gradient(135deg, #E8F5D5, #C5E8B0, #F0F8DC);
+            font-family: 'Trebuchet MS', sans-serif;
+            color: #42613B;
+            animation: fadeInPage 0.8s ease-out forwards;
+        }
+
+        @keyframes fadeInPage {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 25px;
+            background-color: #F5FAED;
+            border: 4px double #A5C98D;
+            border-radius: 25px;
+        }
+
+        .banner {
+            width: 100%;
+            height: 250px;
+            border: 3px solid #B5D49F;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .banner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .logo {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        .logo img {
+            width: 180px;
+            height: 180px;
+            object-fit: contain;
+            border: 3px solid #B5D49F;
+            border-radius: 50%;
+            padding: 8px;
+            background-color: white;
+        }
+
+        h1 {
+            text-align: center;
+            color: #497C3B;
+            font-size: 40px;
+        }
+
+        .description {
+            background-color: #E8F5D5;
+            border: 2px dashed #A5C98D;
+            border-radius: 20px;
+            padding: 25px;
+            line-height: 1.9;
+            text-align: center;
+            font-size: 17px;
+            margin-top: 25px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border: 3px solid #B5D49F;
+            border-radius: 18px;
+            padding: 5px;
+            background-color: white;
+        }
+
+        h2 {
+            text-align: center;
+            color: #588447;
+            margin-top: 35px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #729365;
+        }
+
+        @media (max-width: 650px) {
+            .gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            h1 {
+                font-size: 30px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="banner">
+            <img src="banner2.png" alt="yey banner">
+        </div>
+
+        <div class="logo">
+            <img src="logo.png" alt="Logo Papayalicious">
+        </div>
+
+        <h1>Welcome to Papayalicious!</h1>
+
+        <div class="description">
+            <p>
+                Maligayang bati! Sa init ng panahon, naghahanap tayo ng
+                malamig at nakakapreskong inumin. Ipinapakilala namin ang
+                <b>Papayalicious!</b> Isang inuming magbibigay-lamig
+                at ginhawa sa iyong katawan.
+            </p>
+
+            <p>
+                Ang aming inumin ay sariwang piniga at tiyak na
+                magbibigay-kasiyahan sa iyong panlasa. Ano pa ang
+                hinihintay ninyo? Bumili na kayo at tikman ang tamis
+                na mananatili sa inyong puso at tiyan!
+            </p>
+        </div>
+
+        <h2>Mga Larawan ng Papayalicious</h2>
+
+        <div class="gallery">
+            <img src="papaya1.jpeg" alt="Larawan 1">
+            <img src="papaya2.jpeg" alt="Larawan 2">
+            <img src="papaya3.jpeg" alt="Larawan 3">
+            <img src="papaya4.jpeg" alt="Larawan 4">
+        </div>
+
+        <footer>
+            <p>PAPAYALICIOUS</p>
+            <p>Contact us now!!</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
