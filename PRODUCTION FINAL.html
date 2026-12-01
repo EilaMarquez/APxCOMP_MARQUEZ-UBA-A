@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Papayalicous!!</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 30px;
+            background: linear-gradient(135deg, #E8F5D5, #C5E8B0, #F0F8DC);
+            color: #42613B;
+            animation: fadeInPage 0.8s ease-out forwards;
+        }
+
+        @keyframes fadeInPage {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .logo {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .logo img {
+            width: 250px;
+            height: 250px;
+            object-fit: contain;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 45px;
+            color: #497C3B;
+            margin: 5px;
+        }
+
+        .tagline {
+            text-align: center;
+            font-size: 16px;
+            color: #769C60;
+            font-style: italic;
+            margin-bottom: 25px;
+        }
+
+        .banner {
+            width: 100%;
+            height: 280px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px #78966B55;
+            margin-bottom: 30px;
+        }
+
+        .banner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.75);
+            padding: 25px;
+            border-radius: 20px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 12px #78966B33;
+            border: 1px solid #D4E9C7;
+        }
+
+        h2 {
+            color: #588447;
+            border-bottom: 2px solid #D2E8C2;
+            padding-bottom: 10px;
+        }
+
+        .description {
+            font-size: 16px;
+            line-height: 1.9;
+            text-align: justify;
+        }
+
+        .chart {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        .chart-box {
+            background: #F5FAED;
+            padding: 20px;
+            border-radius: 16px;
+            border: 1px solid #D6E9C9;
+            transition: 0.3s;
+        }
+
+        .chart-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 12px #78966B33;
+        }
+
+        .chart-box h3 {
+            color: #548143;
+            margin-top: 0;
+            font-size: 21px;
+        }
+
+        .chart-box ul {
+            line-height: 1.9;
+            padding-left: 22px;
+        }
+
+        .highlight {
+            color: #739D58;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #729365;
+            font-size: 14px;
+        }
+
+        @media (max-width: 650px) {
+            body {
+                padding: 15px;
+            }
+
+            .chart {
+                grid-template-columns: 1fr;
+            }
+
+            h1 {
+                font-size: 34px;
+            }
+
+            .banner {
+                height: 190px;
+            }
+
+            .logo img {
+                width: 200px;
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">
+        <img src="logo.png" alt="Logo ng Papayalicous">
+    </div>
+
+    <h1>Papayalicous</h1>
+    <p class="tagline">"Preskong inumin, sarap na, sulit pa!"</p>
+
+    <div class="banner">
+        <img src="banner1.png" alt="Larawan ng Papayalicous">
+    </div>
+
+    <div class="card">
+        <h2>Produkto o Serbisyong Ia-alok</h2>
+
+        <div class="description">
+            <p>
+                Natatakam ba kayo sa matatamis o malalamig?
+                Ipinapakilala namin ang <span class="highlight">Papayalicous!</span>
+                Isang nakakapreskong inumin na gawa sa sariwang papaya
+                at may tamang timpla ng tamis. Dahil sa mainit na panahon
+                ngayon, layunin ng aming produkto na magbigay ng lamig
+                at ginhawa sa mga taong nangangailangan ng pampalamig.
+            </p>
+
+            <p>
+                Ang aming mga target na mamimili ay mga manggagawa,
+                mag-aaral, at lahat ng taong nais ng nakakapreskong
+                inumin sa kanilang araw-araw na gawain. Hango ang
+                aming produkto sa masasarap na inumin ng Taiwan.
+                Nais din naming maibahagi ang kaalaman tungkol sa
+                kanilang kultura sa pamamagitan ng aming produkto.
+            </p>
+        </div>
+    </div>.
+
+    <div class="card">
+        <h2>Mga Salik ng Produksyon</h2>
+
+        <div class="chart">
+
+            <div class="chart-box">
+                <h3>01. Lupa</h3>
+                <p><i>Mga likas na yaman na kailangan</i></p>
+                <ul>
+                    <li>Papaya</li>
+                    <li>Tubig</li>
+                    <li>Asukal</li>
+                    <li>Gatas</li>
+                    <li>Yelo</li>
+                    <li>Kahoy</li>
+                    <li>Plastik</li>
+                    <li>Kuryente</li>
+                </ul>
+            </div>
+
+            <div class="chart-box">
+                <h3>02. Paggawa</h3>
+                <p><i>Mga taong gagawa at kanilang mga tungkulin</i></p>
+                <ul>
+                    <li><span class="highlight">Eila</span> – Tagagawa at tagabenta</li>
+                    <li><span class="highlight">Avii</span> – Tagadisenyo at tagapagpondo</li>
+                </ul>
+            </div>
+
+            <div class="chart-box">
+                <h3>03. Kapital</h3>
+                <p><i>Mga kagamitan at puhunan</i></p>
+                <ul>
+                    <li>Panghalo ng inumin (Blender)</li>
+                    <li>Tagalimbag (Printer)</li>
+                    <li>Puhunan</li>
+                    <li>Mga plastik na baso</li>
+                    <li>Mga straw</li>
+                </ul>
+            </div>
+
+            <div class="chart-box">
+                <h3>04. Entreprenyur</h3>
+                <p><i>Mga namamahala sa negosyo</i></p>
+                <ul>
+                    <li><span class="highlight">Eila</span> – Tagapagpasya</li>
+                    <li><span class="highlight">Avii</span> – Tagapagtaguyod at tagapagpalaganap ng produkto</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Pagtutulungan ng Pangkat</h2>
+
+        <p class="description">
+            Gagamitin namin ang aming mga kakayahan upang mapabuti
+            at mapaunlad ang aming negosyo. Si Eila ang mangunguna
+            sa paggawa ng mga desisyong makabubuti para sa aming
+            produkto at mga mamimili. Samantala, si Avii naman ang
+            mangangasiwa sa pagpapakilala at pagtataguyod ng produkto
+            upang mas makilala ito ng mas maraming tao.
+        </p>
+    </div>
+
+    <footer>
+        PAPAYALICOUS
+        <br>
+        Presko at masarap sa bawat higop!
+    </footer>
+
+</div>
+
+</body>
+</html>

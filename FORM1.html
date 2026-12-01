@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Papayalicious Form</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            padding: 30px;
+            background: linear-gradient(135deg, #E8F5D5, #C5E8B0, #F0F8DC);
+            font-family: 'Trebuchet MS', sans-serif;
+            color: #42613B;
+            animation: fadeInPage 0.8s ease-out forwards;
+        }
+
+        @keyframes fadeInPage {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        form {
+            font-family: 'Trebuchet MS', sans-serif;
+            color: #42613B;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 40px;
+            background-color: rgba(255, 255, 255, 0.75);
+            border-radius: 20px;
+            box-shadow: 0 4px 12px #78966B33;
+            border: 1px solid #D4E9C7;
+        }
+
+        h1 {
+            text-align: center;
+            color: #497C3B;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            border: 1px solid #C5DDB5;
+            border-radius: 10px;
+            background-color: #F5FAED;
+            font-family: 'Trebuchet MS', sans-serif;
+            box-sizing: border-box;
+        }
+
+        input[type="radio"] {
+            accent-color: #739D58;
+        }
+
+        textarea {
+            height: 100px;
+            resize: vertical;
+        }
+
+        button {
+            background-color: #8DBB75;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 15px;
+            margin-right: 10px;
+        }
+
+        button:hover {
+            background-color: #588447;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+    <h1>Papayalicious</h1>
+
+    <form action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="388deb04-eef4-4abb-9765-2a819b60a2e7">
+    <label for="fullname"> Full Name: </label>
+    <input type="text" id="fullname" placeholder="Enter your name" required>
+
+    <br><br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="user@domain" required>
+
+    <br><br>
+
+    <div class="form-group1">
+    <label>Gender</label>
+    <br><br>
+    <input type="radio" name="gender" value="Male" required> Male
+    <br><br>
+    <input type="radio" name="gender" value="Female"> Female
+    </div>
+
+    <br><br>
+
+    <div class="form-group1">
+    <label>User Satisfaction</label>
+    <br><br>
+    <input type="radio" name="satisfaction" value="Very Satisfactory" required> Very Satisfactory
+    <br><br>
+    <input type="radio" name="satisfaction" value="Satisfactory"> Satisfactory
+    <br><br>
+    <input type="radio" name="satisfaction" value="Neutral"> Neutral
+    <br><br>
+    <input type="radio" name="satisfaction" value="Inadequate"> Inadequate
+    <br><br>
+    <input type="radio" name="satisfaction" value="Very Inadequate"> Very Inadequate
+
+    <br><br>
+
+    <label for="textbox">Enter text:</label>
+    <br><br>
+    <textarea class="textbox" name="comments" placeholder="Type comments here"></textarea>
+
+    <br><br>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Clear</button>
+
+    </div>
+    </form>
+    </div>
+
+<br>
+
+</body>
+</html>

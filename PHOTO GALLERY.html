@@ -1,0 +1,90 @@
+<html>
+<head>
+
+    <title>Image Gallery</title>
+
+<style> 
+
+        body {
+            margin: 0;
+            padding: 30px;
+            background: linear-gradient(135deg, #E8F5D5, #C5E8B0, #F0F8DC);
+            color: #42613B;
+            animation: fadeInPage 0.8s ease-out forwards;
+        }
+
+        @keyframes fadeInPage {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+img { 
+            width: 370px;
+            height: 370px;
+            object-fit: cover;
+            border: 3px solid #B5D49F;
+            border-radius: 18px;
+            padding: 5px;
+            background-color: white;
+        }
+
+h1 {
+    font-family: 'Courier New', Courier, monospace;
+            text-align: center;
+            color: #497C3B;
+            font-size: 40px;
+}
+
+        .logo {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        .logo img {
+            width: 180px;
+            height: 180px;
+            object-fit: contain;
+            border: 3px solid #B5D49F;
+            border-radius: 50%;
+            padding: 8px;
+            background-color: white;
+        }
+
+</style>
+
+</head>
+<body>
+
+                <div class="logo">
+            <img src="logo.png" alt="Logo Papayalicious">
+        </div>
+    
+<script>
+
+document.writeln("<h1 align='center'>PHOTO GALLERY</h1>"); 
+ 
+document.writeln("<center>");
+
+document.writeln("<br><br>");
+
+document.writeln("<br><br>");
+
+document.writeln("<img src='example1.png' onmouseover=\"this.style.transform='scale(1.5)'; this.style.zIndex='10'\" onmouseout=\"this.style.transform='scale(1)'; this.style.zIndex='1'\">"); 
+
+document.writeln("<img src='example3.png' onmouseover=\"this.style.transform='scale(1.5)'; this.style.zIndex='10'\" onmouseout=\"this.style.transform='scale(1)'; this.style.zIndex='1'\">"); 
+
+document.writeln("<img src='example4.png' onmouseover=\"this.style.transform='scale(1.5)'; this.style.zIndex='10'\" onmouseout=\"this.style.transform='scale(1)'; this.style.zIndex='1'\">"); 
+
+document.writeln("<img src='example2.png' onmouseover=\"this.style.transform='scale(1.5)'; this.style.zIndex='10'\" onmouseout=\"this.style.transform='scale(1)'; this.style.zIndex='1'\">"); 
+
+document.writeln("</center>");
+
+
+</script>
+
+</body>
+</html>
